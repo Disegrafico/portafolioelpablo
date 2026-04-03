@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="portafolio,UX,UI,Diseño gráfico, comunicación corporativa">
+  <meta name="description" content="Soy experto en diseño y comunicación corporativa y este es mi portafolio">
+  <title>Disegrafico - Portafolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container-fluid d-flex justify-content-between align-items-center px-4">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <img src="LOGO.png" alt="Logo Disegrafico" style="height: 50px;">
+        Disegrafico
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero">Sobre mi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#habilidades">Habilidades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#hablemos">Hablemos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="d-flex align-items-center justify-content-start"
+    style="background-image: url('fondo_cabecera_3.jpg'); background-size: cover; background-position: center; min-height: 100vh;">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Hola, soy <span>El Pablo</span></h1>
+      <div class="col-md-8">
+        <p class="lead mt-3 text-shadow">Diseñador gráfico con sólida experiencia en comunicación corporativa, gestión de crisis y
+          producción audiovisual. Hoy finalizando mi formación en Diseño UX/UI a través del programa Talento Digital de
+          SENCE, integrando nuevas metodologías centradas en las personas para transformar necesidades complejas en
+          soluciones digitales claras, funcionales y estratégicas.</p>
+          
+        <p class="lead mt-3 text-shadow">Te invito a explorar mi portafolio y conversemos sobre cómo podemos trabajar juntos para potenciar tus
+          objetivos comunicacionales y construir soluciones que realmente conecten con tus usuarios.</p>
+
+        <section id="button" class="mt-4">
+          <a href="cv_pablo.pdf" target="_blank" rel="noopener noreferrer">
+            <button id="btn-enviarcv" class="btn btn-vercv" type="button">Ver CV</button>
+          </a>
+      </div>
+      <!-- se inician los badges(etiquetas) de las 
+             competencias
+             flex-wrap: envolver todo el contenido interior
+             pero en la practica lo que hace es que si un contenido
+             no es capaz de estar en la misma linea, lo pasará automatica a la siguiente respetando el espaciado
+             gap-2(0.5 rem): establecer un espaciado entre los elementos
+             (columnas de 2) -->
+
+      <div class="row mt-4">
+        <div class="col-12 d-flex flex-wrap gap-2 badges-container">
+
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Diseño UX
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Diseño UI
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Web
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Audiovisual
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Resdes sociales
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Comunicaciones internas
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Comunicaciones externas
+          </span>
+          <span class="badge border text-dark rounded-pill
+                    px-4 py-2 fw-normal badge-size">
+            Fotografía
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!--Inicio sección Habilidades-->
+  <section id="habilidades" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Habilidades</h2>
+      <div class="carousel slide" id="carouselSkills" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <!-- 
+                        row-cols-1 que por defecto
+                        en dispositivos moviles utilizará una columna
+                        row-cols-md-3
+                        row-cols-md-3: desde las pantallas de tipo md
+                        (tablets en adelante) la cantidad de columnas
+                        por fila será 3
+                        -->
+            <div class="row row-cols-1
+                        row-cols-md-3 g-4 justify-content-center">
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="figma.svg" alt="Logo de Figma" class="img-fluid" style="max-height:120px ;
+                            width: auto;">
+                </div>
+
+              </div>
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="ilustrator.png" alt="Logo de Ilustratora" class="img-fluid" style="max-height:120px ;
+                            width: auto;">
+                </div>
+
+              </div>
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="indesign.png" alt="Logo de Figma" class="img-fluid" style="max-height: 120px ;
+                            width: auto;">
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <!-- 
+                        row-cols-1 que por defecto
+                        en dispositivos moviles utilizará una columna
+                        row-cols-md-3
+                        row-cols-md-3: desde las pantallas de tipo md
+                        (tablets en adelante) la cantidad de columnas
+                        por fila será 3
+                        -->
+            <div class="row row-cols-1
+                        row-cols-md-3 g-4 justify-content-center">
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="photoshop.png" alt="Logo de Github" class="img-fluid" style="max-height:120px ;
+                            width: auto;">
+                </div>
+
+              </div>
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="premiere.png" alt="Logo de Google Drive" class="img-fluid" style="max-height:120px ;
+                            width: auto;">
+                </div>
+
+              </div>
+              <div class="col d-flex justify-content-center">
+                <div class="card h-100 border border-dark
+                            rounded-3 d-flex align-items-center justify-content-center p-4 text-center"
+                  style="aspect-ratio: 1/1; max-width: 250px;width: 100%;">
+                  <img src="studiocode.png" alt="Logo de Visual Studio Code" class="img-fluid" style="max-height:120px ;
+                            width: auto;">
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!--botones-->
+        <button class="carousel-control-prev custom-carousel-btn" type="button" data-bs-target="#carouselSkills"
+          data-bs-slide="prev">
+          <div class="control-box">
+            <span class="carousel-control-prev-icon"></span>
+
+          </div>
+          <span class="visually-hidden">Atras</span>
+
+        </button>
+
+        <button class="carousel-control-next custom-carousel-btn" type="button" data-bs-target="#carouselSkills"
+          data-bs-slide="next">
+          <div class="control-box">
+            <span class="carousel-control-next-icon"></span>
+
+          </div>
+          <span class="visually-hidden">Siguiente</span>
+
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <!-- Fin sección habilidades-->
+
+
+
+  <!-- PROYECTOS DESTACADOS -->
+  <section id="proyectos" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Proyectos Destacados</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Proyecto 1 -->
+        <div class="col-md-4">
+          <div class="project-card shadow-sm">
+
+            <div class="project-img-container">
+              <img src="logovs_1.jpg" alt="" class="w-100 h-100 object-fit-cover">
+            </div>
+
+            <div class="p-4 d-flex flex-column justify-content-between">
+              <h5 class="fw-bold">Investigación UX</h5>
+              <p class="card-text text-secondary small">Evaluar y edintificar si la experiencia digital está alineada
+                con la promesa de la marca.</p>
+              <!-- Botón centrado -->
+              <div class="text-center mt-3">
+                <a href="#proyecto1" class="btn btn-proyecto">Ver proyecto</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- Proyecto 2 -->
+        <div class="col-md-4">
+          <div class="card project-card shadow-sm">
+            <div class="card h-100 border-secondary-subtle
+                    shadow-sm overflow-hidden card-border-radius">
+              <div style="height: 200px;overflow: hidden;">
+                <img src="dcu_ux4all.jpg" alt=" " class="w-100 h-100 object-fit-cover">
+              </div>
+
+              <div class="p-4 d-flex flex-column justify-content-between">
+                <h5 class="fw-bold">Diseño centrado en el usuario</h5>
+                <p class="card-text text-secondary small">Analizar, evaluar, comparar y proponer una solución digital
+                  para la web de UX4ALL.</p>
+                <!-- Botón centrado -->
+                <div class="text-center mt-3">
+                  <a href="#proyecto2" class="btn btn-proyecto">Ver proyecto</a>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="col-md-4">
+          <div class="card project-card shadow-sm">
+            <div class="card h-100 border-secondary-subtle
+                    shadow-sm overflow-hidden card-border-radius">
+              <div style="height: 200px;overflow: hidden;">
+                <img src="interfazux4all.jpg" alt=" " class="w-100 h-100 object-fit-cover">
+
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Diseño interfaz app UX4ALL</h5>
+                <p class="card-text text-secondary small">Propuesta de diseño de interfaz movil para UX4ALL utilizando
+                  herramientas y técnicas de diseño ux/ui.</p>
+                <!-- Botón centrado -->
+                <div class="text-center mt-3">
+                  <a href="#proyecto3" class="btn btn-proyecto">Ver proyecto</a>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTO 1 -->
+  <section id="proyecto1" class="py-5">
+    <div class="container">
+      <h5 class="fw-bold mb-4 text-center">Investigación UX:</h5>
+      <h2 class="fw-bold mb-4 text-center">Análisis de la web Victoria’s Secret Chile</h2>
+
+      <div class="row g-4">
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-6">
+          <div class="vs-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Descripción y Desafío</h5>
+            <p>
+              El objetivo de este proyecto consistió en efectuar un análisis que permitiera determinar las fricciones en
+              la navegación, compra y servicio de postventa de la página web de Victoria’s Secret Chile. Para ello, fue
+              necesario aplicar las técnicas de investigación ux para identificar los puntos críticos y comprender cómo
+              impactan en la percepción de valor, la conversión y fidelización del público objetivo de la marca.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-6">
+          <div class="vs-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Solución Propuesta</h5>
+            <p>
+              La propuesta se enfocó en rediseñar la arquitectura de información para simplificar la navegación,
+              reorganizar categorías y destacar filtros clave, priorizando disponibilidad por talla. Se añadieron
+              alertas de stock, mejoras en checkout y seguimiento, junto con fotos diversas, videos de fit y un embalaje
+              más alineado a la experiencia premium.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-6">
+          <div class="vs-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Herramientas, Aprendizajes & Métricas</h5>
+            <p>
+              La investigación combinó encuestas, pruebas de usabilidad, user persona, mapa de empatía, user journey
+              map, análisis del customer journey map, entre otros, para detectar patrones y puntos de dolor. Destacó la
+              necesidad de transparentar stock, reducir complejidad visual, agilizar la postventa y mejorar la forma de
+              entrega de los productos. Métricas como más del 60% sin talla y 58% insatisfechas con el despacho
+              permitieron priorizar mejoras de conversión y satisfacción.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="col-md-6">
+          <div class="vs-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Habilidades técnicas & Justificación</h5>
+            <p>
+              Este caso de estudio evidencia habilidades técnicas clave en investigación UX, como diseño y aplicación de
+              encuestas, pruebas de usabilidad, análisis de arquitectura de información, construcción de User Persona y
+              Journey Maps, y síntesis de insights para proponer mejoras estratégicas. Su uso se justifica porque
+              demuestra mi capacidad para abordar un proyecto UX completo en un e‑commerce real, identificando
+              fricciones críticas y transformándolas en soluciones que optimizan la experiencia digital y fortalecen la
+              coherencia de marca.
+            </p>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="#proyectos" class="btn btn-proyecto">Volver a proyectos</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTO 2 -->
+  <section id="proyecto2" class="py-5">
+    <div class="container">
+      <h5 class="fw-bold mb-4 text-center">Análisis Diseño Centrado en el Usuario:</h5>
+      <h2 class="fw-bold mb-4 text-center">Plataforma educativa UX4ALL</h2>
+      <div class="row g-4">
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+          <div class="ux-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Descripción del proyecto</h5>
+            <p>
+              El proyecto UX4ALL consistió en analizar y rediseñar una plataforma educativa que presentaba problemas
+              críticos de accesibilidad, navegación y coherencia visual. El trabajo abarcó investigación de usuarios,
+              evaluación heurística, análisis comparativo de plataformas, construcción de perfiles y mapas de
+              experiencia, y desarrollo de propuestas de diseño iterativas. El objetivo fue transformar una experiencia
+              fragmentada en un entorno digital inclusivo, claro y funcional para estudiantes con diversas capacidades.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+          <div class="ux-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Desafío principal</h5>
+            <p>
+              El desafío central fue abordar simultáneamente múltiples fricciones que afectaban la experiencia del
+              usuario: navegación confusa, arquitectura de información poco intuitiva, barreras de accesibilidad,
+              sobrecarga visual y ausencia de retroalimentación clara en tareas críticas. Estas dificultades impactaban
+              especialmente a usuarios con baja visión, neurodivergencias o fatiga cognitiva, quienes requerían rutas
+              simples, interfaces limpias y un sistema que facilitara la organización del tiempo y el seguimiento del
+              progreso.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+          <div class="ux-card p-4 shadow-sm h-100">
+            <h5 class="fw-bold mb-3">Solución propuesta</h5>
+            <p>
+              Esta se centró en rediseñar la plataforma bajo principios de Diseño Centrado en el Usuario y Diseño
+              Centrado en los Humanos. Se propuso reorganizar el menú, incorporar breadcrumbs, mejorar la jerarquía
+              visual, añadir controles de accesibilidad, integrar indicadores de progreso, validar formularios con
+              mensajes accesibles y ofrecer confirmaciones claras al enviar tareas. También se incluyeron paneles
+              simples, resúmenes semanales y un calendario integrado para apoyar la gestión del tiempo, una necesidad
+              recurrente en los usuarios.
+            </p>
+          </div>
+        </div>
+
+        <!-- Fila de imágenes entre Tarjeta 3 y Tarjeta 4 -->
+
+        <div class="col-12">
+          <div class="row g-4 justify-content-center">
+
+            <!-- Imagen 1 -->
+            <div class="col-md-6">
+              <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+                data-bs-toggle="modal" data-bs-target="#modalImg1">
+                <img src="diagrama.jpg" class="img-fluid rounded-3">
+              </button>
+
+              <div class="text-center mt-4">
+                <h6 class="fw-bold mb-3">Diagrama de flujo DCU</h6>
+              </div>
+            </div>
+
+            <!-- Imagen 2 -->
+            <div class="col-md-6">
+              <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+                data-bs-toggle="modal" data-bs-target="#modalImg2">
+                <img src="valentina.jpg" class="img-fluid rounded-3">
+              </button>
+              <div class="text-center mt-4">
+                <h6 class="fw-bold mb-3">User persona</h6>
+              </div>
+            </div>
+
+            <!-- Imagen 3 -->
+            <div class="col-md-6">
+              <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+                data-bs-toggle="modal" data-bs-target="#modalImg3">
+                <img src="user_journer_map.jpg" class="img-fluid rounded-3">
+              </button>
+              <div class="text-center mt-4">
+                <h6 class="fw-bold mb-3">User journer map</h6>
+              </div>
+            </div>
+
+            <!-- Imagen 4 -->
+            <div class="col-md-6">
+              <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+                data-bs-toggle="modal" data-bs-target="#modalImg4">
+                <img src="home.jpg" class="img-fluid rounded-3">
+              </button>
+              <div class="text-center mt-4">
+                <h6 class="fw-bold mb-3">Propuesta wireframe web UX$ALL</h6>
+              </div>
+            </div>
+
+            <!-- Modal 1 -->
+            <div class="modal fade custom-modal" id="modalImg1" tabindex="-1">
+              <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content modal-dark">
+                  <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+                  <div class="modal-body text-center">
+                    <img src="diagrama.jpg" class="img-fluid rounded-4 shadow-lg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div class="modal fade custom-modal" id="modalImg2" tabindex="-1">
+              <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content modal-dark">
+                  <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+                  <div class="modal-body text-center">
+                    <img src="valentina.jpg" class="img-fluid rounded-4 shadow-lg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div class="modal fade custom-modal" id="modalImg3" tabindex="-1">
+              <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content modal-dark">
+                  <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+                  <div class="modal-body text-center">
+                    <img src="user_journer_map.jpg" class="img-fluid rounded-4 shadow-lg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal 4 -->
+            <div class="modal fade custom-modal" id="modalImg4" tabindex="-1">
+              <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content modal-dark">
+                  <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+                  <div class="modal-body text-center">
+                    <img src="home.jpg" class="img-fluid rounded-4 shadow-lg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- Tarjeta 4 -->
+            <div class="col-md-4">
+              <div class="ux-card p-4 shadow-sm h-100">
+                <h5 class="fw-bold mb-3">Herramienta técnica utilizada</h5>
+                <p>
+                  El proyecto se desarrolló con métodos UX que respaldaron cada decisión de diseño. La evaluación
+                  heurística
+                  de Nielsen permitió detectar problemas de usabilidad, mientras que el benchmarking de Coursera, Udemy
+                  y
+                  Domestika definió estándares y buenas prácticas. La creación de User Personas, Journey Maps y
+                  escenarios
+                  de uso profundizó en las necesidades reales, y los wireframes iterativos facilitaron validar
+                  soluciones y
+                  optimizar la arquitectura de información.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tarjeta 5 -->
+            <div class="col-md-4">
+              <div class="ux-card p-4 shadow-sm h-100">
+                <h5 class="fw-bold mb-3">Principales aprendizajes alcanzados</h5>
+                <p>
+                  La accesibilidad no es un complemento, sino un
+                  requisito para garantizar autonomía, equidad y confianza en entornos educativos digitales.
+                  También evidenció la importancia de reducir la carga cognitiva mediante interfaces limpias,
+                  predecibles y
+                  consistentes. Asimismo, se reafirmó el valor de la retroalimentación inmediata, la claridad en las
+                  rutas
+                  de navegación y la integración de herramientas que apoyen la organización del tiempo y el seguimiento
+                  del
+                  progreso académico.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tarjeta 6 -->
+            <div class="col-md-4">
+              <div class="ux-card p-4 shadow-sm h-100">
+                <h5 class="fw-bold mb-3">Habilidades técnicas y Justificación</h5>
+                <p>
+                  Este caso permitió identificar de forma clara problemas de usabilidad, establecer estándares de
+                  referencia
+                  y detectar buenas prácticas aplicables al diseño, entre otras. Su uso se justifica
+                  porque aborda un desafío real: optimizar una plataforma educativa con barreras de navegación y
+                  accesibilidad, permitiéndome aplicar metodologías del Diseño Centrado en el Usuario y
+                  generar soluciones inclusivas basadas en evidencia.
+                </p>
+              </div>
+            </div>
+            <div class="text-center mt-5">
+              <a href="#proyectos" class="btn btn-proyecto">Volver a proyectos</a>
+            </div>
+
+          </div>
+        </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTO 3 -->
+  <section id="proyecto3" class="py-5">
+    <div class="container">
+      <h5 class="fw-bold mb-4 text-center">Diseño interfaz</h5>
+      <h2 class="fw-bold mb-4 text-center">Aplicación móvil educativa UX4ALL</h2>
+
+      <div class="row g-4">
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Descripción del Proyecto</h5>
+              <p>La actividad consistió en diseñar la interfaz inicial de la app UX4ALL y luego mejorarla aplicando
+                las heurísticas de Nielsen. El proyecto incluyó evaluación, rediseño, definición de componentes y
+                construcción de una propuesta visual coherente.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Desafío Principal</h5>
+              <p>El mayor desafío fue transformar una interfaz inicial con problemas de usabilidad —falta de estados,
+                validaciones, jerarquía y consistencia— en una propuesta sólida, accesible y escalable.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Solución Propuesta</h5>
+              <p>La solución fue rediseñar toda la experiencia: validaciones en tiempo real, breadcrumbs, botones con
+                estados, navegación clara, grilla consistente, diseño responsive y un sistema visual completo.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Herramientas Técnicas</h5>
+              <p>El prototipo y la arquitectura visual fueron desarrollados en Figma, donde se construyeron flujos,
+                componentes, estados y la navegación completa.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Aprendizajes alcanzados</h5>
+              <p>Aprendí a aplicar heurísticas de Nielsen de forma práctica, a estructurar un sistema de diseño
+                completo y a justificar decisiones mediante accesibilidad, consistencia y grillas responsivas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Impacto logrado</h5>
+              <p>El rediseño mejoró la claridad visual, redujo errores de ingreso gracias a validaciones y aumentó la
+                eficiencia de navegación mediante atajos y breadcrumbs.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 7 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Habilidades técnicas</h5>
+              <p>Apliqué diseño de interacción, heurísticas, arquitectura de información, diseño responsive, creación
+                de componentes atómicos, accesibilidad WCAG y prototipado avanzado.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 8 -->
+        <div class="col-md-6">
+          <div class="ux-card-img shadow-sm h-100">
+            <div class="p-4">
+              <h5 class="fw-bold mb-3">Justificación de elección</h5>
+              <p>Este proyecto lo elegí porque demuestra mi capacidad para diagnosticar problemas reales de
+                usabilidad, rediseñar una experiencia completa y construir un sistema escalable con fundamentos sólidos.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- GALERÍA DE IMÁGENES -->
+
+        <!-- Imagen 5 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg5">
+            <img src="proyecto_3_a.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Propuesta inicial app UX4ALL</h6>
+          </div>
+        </div>
+
+
+        <!-- Imagen 6 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg6">
+            <img src="proyecto_3_b.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Diseño átomos y moléculas</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 7 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg7">
+            <img src="proyecto_3_c.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Diseño de organismos</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 8 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg8">
+            <img src="proyecto_3_d.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Diseño de plantillas y páginas</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 9 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg9">
+            <img src="proyecto_3_e.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Paleta de colores y tipografía</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 10 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg10">
+            <img src="proyecto_3_f.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Propuesta de diseño app UX4ALL</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 11 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg11">
+            <img src="proyecto_3_g.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Diseño prototipo en Figma</h6>
+          </div>
+        </div>
+
+        <!-- Imagen 12 -->
+        <div class="col-md-6">
+          <button class="ux-card-img-full shadow-sm p-0 border-0 bg-transparent w-100 modal-trigger"
+            data-bs-toggle="modal" data-bs-target="#modalImg12">
+            <img src="proyecto_3_h.jpg" class="img-fluid rounded-3">
+          </button>
+
+          <div class="text-center mt-4">
+            <h6 class="fw-bold mb-3">Video flujo de navegación en Figma</h6>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- MODALES -->
+    <div class="modal fade custom-modal" id="modalImg5" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_a.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg6" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_b.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg7" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_c.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg8" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_d.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg9" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_e.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg10" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_f.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg11" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <img src="proyecto_3_g.jpg" class="img-fluid rounded-4 shadow-lg">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="modalImg12" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content modal-dark">
+          <button class="btn-close-custom" data-bs-dismiss="modal"></button>
+          <div class="modal-body text-center">
+            <video class="img-fluid rounded-4 shadow-lg" controls autoplay>
+              <source src="video.webm" type="video/webm">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="#proyectos" class="btn btn-proyecto">Volver a proyectos</a>
+    </div>
+
+    </div>
+    </div>
+  </section>
+
+
+  <!-- HABLEMOS -->
+  <section id="hablemos" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Hablemos y creemos grandes proyectos</h2>
+
+      <div class="row justify-content-center align-items-center">
+        <!-- Columna izquierda: imagen -->
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="foto_perfil.jpg" alt="Imagen de contacto" class="img-fluid rounded shadow-sm">
+        </div>
+
+        <!-- Columna derecha: formulario -->
+        <div class="col-md-6">
+          <form class="p-4 shadow-sm bg-light rounded">
+            <div class="mb-3">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-control" placeholder="Tu nombre">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Correo</label>
+              <input type="email" class="form-control" placeholder="tucorreo@mail.com">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje"></textarea>
+            </div>
+
+            <div class="d-grid gap-2">
+              <button id="btnEnviar" class="btn btn-enviar" type="button">Enviar</button>
+              <button id="btnCancelar" class="btn btn-cancelar" type="button">Cancelar</button>
+
+              <script>
+                document.getElementById("btnEnviar").addEventListener("click", function () {
+                  alert("Formulario enviado correctamente");
+                });
+
+                document.getElementById("btnCancelar").addEventListener("click", function () {
+                  document.querySelector("form").reset();
+                });
+              </script>
+
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER-->
+  <footer class="py-4 bg-dark text-white">
+    <div class="container-fluid d-flex justify-content-between align-items-center px-4">
+
+      <!-- Texto del footer -->
+      <p class="m-0">© 2026 Disegrafico — Todos los derechos reservados</p>
+
+      <div class="d-flex gap-3 footer-social-links">
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/astro.can/" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-instagram" style="font-size: 1.5rem;"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://web.facebook.com/pablo.venegas.espinoza/" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-facebook" style="font-size: 1.5rem;"></i>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/pablo-venegas-7a257b7b/" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-linkedin" style="font-size: 1.5rem;"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
